@@ -2,17 +2,17 @@
 
 # Miguel Alcendra 👋
 
-### Software Analysis & Development student · SENA
+### Software Analysis & Development · SENA
 
-**I build practical software—from polished web experiences to the systems and logic behind them.**
+**Building practical software. Exploring Linux, systems, and hardware.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-alejandro-alcendra-p%C3%A9rez-995883343/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/miguel.alcendra/?hl=es-la)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mirukibs12.km@gmail.com)
 
-<img src="./assets/setup.png" alt="My gaming and development setup with blue RGB lighting" width="100%">
+<img src="./assets/setup.png" alt="Blue RGB gaming and development setup" width="100%">
 
-<sub>My setup — blue RGB, good vibes, and a screen full of possibilities.</sub>
+<sub>My workspace: blue RGB, good vibes, and a screen full of possibilities.</sub>
 
 </div>
 
@@ -20,25 +20,31 @@
 
 ## 👨‍💻 About me
 
-I'm a software development student at **SENA** with a background in hardware maintenance. I like understanding how things work end to end: from designing an interface and connecting an API to working through data structures, parsing, and system logic. I'm especially interested in **Linux, infrastructure, and building useful, efficient applications**.
+I'm a software development student at **SENA** with a background in hardware maintenance. I enjoy understanding how things work end to end: building interfaces, connecting APIs, and exploring the logic and systems underneath. I'm especially interested in **Linux, infrastructure, and efficient applications**.
 
 ## 🖥️ Linux, setup & hardware
 
-I enjoy exploring Linux, monitoring systems, and getting hands-on with the hardware that makes everything run. Here's a closer look at my workspace and hardware tinkering:
+A few snapshots of what I enjoy outside of writing code: learning Linux, monitoring systems, building my workspace, and getting hands-on with PC hardware.
 
 <div align="center">
 
-### RGB workspace
+### 01 · Linux in action
+
+<img src="./assets/linux-monitoring.png" alt="Linux terminal and system resource monitoring on my laptop" width="75%">
+
+<sub>Exploring the terminal and keeping an eye on system resources.</sub>
+
+### 02 · RGB workspace
 
 <img src="./assets/setup-purple.png" alt="My gaming setup with purple RGB lighting and dual displays" width="100%">
 
-<sub>A closer look at my RGB-lit workspace.</sub>
+<sub>A closer look at my RGB-lit gaming and development setup.</sub>
 
-### Hardware exploration
+### 03 · Hardware exploration
 
-<img src="./assets/motherboard-project.png" alt="A motherboard and processor during hardware exploration" width="100%">
+<img src="./assets/motherboard-project.png" alt="Motherboard and processor during hardware exploration" width="100%">
 
-<sub>Exploring PC components and the hardware behind the system.</sub>
+<sub>Getting familiar with the components that bring a computer to life.</sub>
 
 </div>
 
