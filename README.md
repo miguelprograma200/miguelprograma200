@@ -22,6 +22,26 @@
 
 I'm a software development student at **SENA** with a background in hardware maintenance. I like understanding how things work end to end: from designing an interface and connecting an API to working through data structures, parsing, and system logic. I'm especially interested in **Linux, infrastructure, and building useful, efficient applications**.
 
+## 🖥️ Linux, setup & hardware
+
+I enjoy exploring Linux, monitoring systems, and getting hands-on with the hardware that makes everything run. Here's a closer look at my workspace and hardware tinkering:
+
+<div align="center">
+
+### RGB workspace
+
+<img src="./assets/setup-purple.png" alt="My gaming setup with purple RGB lighting and dual displays" width="100%">
+
+<sub>A closer look at my RGB-lit workspace.</sub>
+
+### Hardware exploration
+
+<img src="./assets/motherboard-project.png" alt="A motherboard and processor during hardware exploration" width="100%">
+
+<sub>Exploring PC components and the hardware behind the system.</sub>
+
+</div>
+
 ## 🚀 Featured projects
 
 | Project | What it does |
