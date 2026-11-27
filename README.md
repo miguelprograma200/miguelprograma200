@@ -2,37 +2,36 @@
 
 # Miguel Alcendra 👋
 
-### Software Analysis & Development student at SENA
+### Software Analysis & Development student · SENA
 
-I build practical software—from web interfaces and APIs to the foundations underneath them.
+**I build practical software—from polished web experiences to the systems and logic behind them.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-alejandro-alcendra-p%C3%A9rez-995883343/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/miguel.alcendra/?hl=es-la)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mirukibs12.km@gmail.com)
 
+<img src="./assets/setup.png" alt="My gaming and development setup with blue RGB lighting" width="100%">
+
+<sub>My setup — blue RGB, good vibes, and a screen full of possibilities.</sub>
+
 </div>
 
 ---
 
-## About me
+## 👨‍💻 About me
 
-I'm a software development student with a background in hardware maintenance. I enjoy understanding how systems work end to end: shaping a useful interface, connecting it to an API, and thinking carefully about the logic and data behind it. I'm especially interested in Linux, infrastructure, and building clear, efficient applications.
+I'm a software development student at **SENA** with a background in hardware maintenance. I like understanding how things work end to end: from designing an interface and connecting an API to working through data structures, parsing, and system logic. I'm especially interested in **Linux, infrastructure, and building useful, efficient applications**.
 
-## Selected projects
+## 🚀 Featured projects
 
-### [NEXUS](https://github.com/miguelprograma200/NEXUS)
-A dark monitoring and infrastructure dashboard, built with Flask, vanilla JavaScript, HTML, and CSS.
+| Project | What it does |
+| --- | --- |
+| [**NEXUS**](https://github.com/miguelprograma200/NEXUS) | A dark monitoring and infrastructure dashboard built with Flask, JavaScript, HTML, and CSS. |
+| [**CoreData Key-Value Engine**](https://github.com/miguelprograma200/coredata-kv-engine) | An in-memory key-value store in C and C++, exploring memory management and data structures. |
+| [**Advanced Math Engine**](https://github.com/miguelprograma200/matem-ticas-avanzadas) | A C++17 recursive-descent parser for mathematical expressions and operator precedence. |
+| [**Cafetal**](https://github.com/miguelprograma200/Cafetal) | A Flask website celebrating Colombian coffee, its regions, culture, and preparation methods. |
 
-### [CoreData Key-Value Engine](https://github.com/miguelprograma200/coredata-kv-engine)
-An in-memory key-value store implemented in both C and C++, exploring dynamic memory management, data structures, and language design trade-offs.
-
-### [Advanced Math Engine](https://github.com/miguelprograma200/matem-ticas-avanzadas)
-A C++17 recursive-descent parser that evaluates mathematical expressions, including nested parentheses and operator precedence.
-
-### [Cafetal](https://github.com/miguelprograma200/Cafetal)
-A Flask-powered website about Colombian coffee, with pages covering coffee-growing regions, culture, and preparation methods.
-
-## Technologies
+## 🧰 Tech I work with
 
 **Languages**  
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
@@ -48,7 +47,7 @@ A Flask-powered website about Colombian coffee, with pages covering coffee-growi
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-## GitHub
+## 📊 GitHub at a glance
 
 <div align="center">
 
